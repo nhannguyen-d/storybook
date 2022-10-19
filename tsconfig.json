@@ -1,0 +1,32 @@
+{
+  "extends": "@digi-b2b/scripts/tsconfig/tsconfig.vite.json",
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": {
+      "@stb/*": ["*"],
+      "@root/*": ["../../../*"],
+      // Components, UIs want to show its stories
+      "@digi-b2b/scripts/*": ["../../../packages/scripts/*"],
+      "@digi-b2b/components/*": ["../../../packages/components/src/*"]
+    },
+    "allowJs": true,
+    "esModuleInterop": true,
+    "noFallthroughCasesInSwitch": true,
+    "noImplicitAny": true,
+    "noImplicitReturns": true,
+    "noImplicitThis": false,
+    "pretty": true,
+    "strictNullChecks": true,
+    "downlevelIteration": true
+  },
+  "include": [
+    "./**/*",
+    "**/*.mdx",
+  ],
+  "exclude": [
+    "node_modules",
+    "dist",
+    "src/**/*.test.tsx",
+    "types"
+  ]
+}
