@@ -22,7 +22,7 @@ module.exports = {
     '@storybook/addon-links',
     '@storybook/addon-essentials',
     '@storybook/addon-interactions',
-    '../src/components/addons/ChangelogTab/register.tsx',
+    // '../src/components/addons/ChangelogTab/register.tsx',
   ],
   framework: '@storybook/react',
   typescript: {
