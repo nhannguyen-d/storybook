@@ -10,6 +10,7 @@ module.exports = {
     '../docs/*.stories.mdx',
     '../docs/**/*.stories.mdx',
     '../../../packages/components/**/*.stories.@(js|jsx|ts|tsx|mdx)',
+    '../../../packages/core/**/*.stories.@(js|jsx|ts|tsx|mdx)',
   ],
   addons: [
     // '@storybook/addon-knobs',
@@ -58,6 +59,8 @@ module.exports = {
           '@stb': join('../src'),
           '@digi-b2b/components': join('../../../packages/components/src'),
           '@digi-b2b/scripts': join('../../../packages/scripts'),
+          '@digi-b2b/search': join('../../../packages/core/search/src'),
+          '@digi-b2b/design-system': join('../../../packages/core/design-system/src'),
         },
       },
     });

@@ -7,7 +7,12 @@
       "@root/*": ["../../../*"],
       // Components, UIs want to show its stories
       "@digi-b2b/scripts/*": ["../../../packages/scripts/*"],
-      "@digi-b2b/components/*": ["../../../packages/components/src/*"]
+      "@digi-b2b/components/*": ["../../../packages/components/src/*"],
+      "@digi-b2b/search/*": ["../../../packages/core/search/src/*"],
+      "@digi-b2b/design-system": ["../../../packages/core/design-system/src/index"],
+      "@digi-b2b/design-system/*": ["../../../packages/core/design-system/src/*"],
+      "@digi-b2b/helpers": ["../../../packages/core/helpers/src/index"],
+      "@digi-b2b/helpers/*": ["../../../packages/core/helpers/src/*"]
     },
     "allowJs": true,
     "esModuleInterop": true,
@@ -19,14 +24,6 @@
     "strictNullChecks": true,
     "downlevelIteration": true
   },
-  "include": [
-    "./**/*",
-    "**/*.mdx",
-  ],
-  "exclude": [
-    "node_modules",
-    "dist",
-    "src/**/*.test.tsx",
-    "types"
-  ]
+  "include": ["./**/*", "**/*.mdx"],
+  "exclude": ["node_modules", "dist", "src/**/*.test.tsx", "types"]
 }
