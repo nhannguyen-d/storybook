@@ -1,8 +1,17 @@
-import { StylesProvider } from '@mui/styles'
-import { ThemeProvider, createTheme } from '@mui/material/styles'
+import { ThemeProvider as StyledThemeProvider } from 'styled-components'
+import { ThemeProvider, createTheme, Theme } from '@mui/material/styles'
+import { StyledEngineProvider } from '@mui/material'
 import CssBaseline from '@mui/material/CssBaseline'
 import GlobalStyle from '@digi-b2b/components/styles/global'
-import { themeOptions } from '@digi-b2b/components/styles/theme/material-theme'
+import themeOptions from '../../styles/theme'
+
+interface Props{
+  theme: Theme
+  children?: React.ReactNode
+}
+
+
+const ThemeProviderFixed = StyledThemeProvider as unknown as React.FC<React.PropsWithChildren<Props>>
 
 /**
  * StoryProvider is a place to store all of `providers` if want to show the stories
@@ -11,13 +20,15 @@ export const StoryProvider = ({ children, globals }: { children: any, globals: a
   const theme = createTheme(themeOptions)
 
   return (
-    <StylesProvider injectFirst>
-      <ThemeProvider theme={theme}>
-        {/* CssBaseline kickstart an elegant, consistent, and simple baseline to build upon. */}
-        <CssBaseline />
-        <GlobalStyle />
-        {children}
-      </ThemeProvider>
-    </StylesProvider>
+    <StyledEngineProvider injectFirst>
+      <ThemeProviderFixed theme={theme}>
+        <ThemeProvider theme={theme}>
+          {/* CssBaseline kickstart an elegant, consistent, and simple baseline to build upon. */}
+          <CssBaseline />
+          <GlobalStyle />
+          {children}
+        </ThemeProvider>
+      </ThemeProviderFixed>
+    </StyledEngineProvider>
   )
 }
