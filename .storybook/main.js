@@ -38,6 +38,7 @@ module.exports = {
     // console.log('vite origin', config);
 
     config = mergeConfig(config, {
+      define: { 'process.env': {} },
       build: {
         minify: false,
         commonjsOptions: {
