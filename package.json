@@ -9,7 +9,7 @@
     "clean": "rm -rf node_modules",
     "prepare": "npx husky install",
     "doctoc": "doctoc --title '## Table of Contents' --update-only ./src/components",
-    "start": "serve -l 6004 -s story-static"
+    "start": " serve -l 6004 -s storybook-static"
   },
   "engines": {
     "node": ">=12.0.0"
