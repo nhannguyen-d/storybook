@@ -1,26 +1,4 @@
-# Change Log
-
-# R1 Rules
-
-## Project structure:
-
-```
-digi-container (r1/develop)
-|--apps
-  |--b2b-bo (run BO website)
-  |--b2b-sf (run SF website)
-  |--storybook (run storybook website)
-|--docker
-|--packages
-  |--b2b-search (includes isolating components for searching in SF)
-  |--core (includes isolating components for reusing)
-    |--bo-design-system
-    |--design-system
-    |--helper
-  |--sdk (includes endpoints of BO)
-  |--sdk-sf (includes endpoints of SF)
-|--patches
-```
+# Naming convention
 
 ## Import Rule
 
