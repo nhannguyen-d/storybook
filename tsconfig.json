@@ -6,7 +6,6 @@
       "@stb/*": ["*"],
       "@root/*": ["../../../*"],
       // Components, UIs want to show its stories
-      "@digi-b2b/components/*": ["../../../packages/components/src/*"],
       "@digi-b2b/search/*": ["../../../packages/core/search/src/*"],
       "@digi-b2b/design-system": ["../../../packages/core/design-system/src/index"],
       "@digi-b2b/design-system/*": ["../../../packages/core/design-system/src/*"],

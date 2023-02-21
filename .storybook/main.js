@@ -58,7 +58,6 @@ module.exports = {
         alias: {
           '@root': join('../../..'),
           '@stb': join('../src'),
-          '@digi-b2b/components': join('../../../packages/components/src'),
           '@digi-b2b/scripts': join('../../../packages/scripts'),
           '@digi-b2b/search': join('../../../packages/core/search/src'),
           '@digi-b2b/design-system': join('../../../packages/core/design-system/src'),
