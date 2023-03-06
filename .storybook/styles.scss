@@ -43,6 +43,35 @@ div.sbdocs-preview {
     border: none;
     background-color: transparent;
   }
+
+  .innerZoomElementWrapper > div {
+    width: 100%;
+    position: relative;
+  }
+
+  .layout-storybook {
+    .sidebar {
+      position: inherit;
+      z-index: 1;
+      &.eeCUmN {
+        left: -290px;
+      }
+    }
+    .content {
+      padding-left: 0 !important;
+      position: relative;
+      z-index: 1;
+      .sticky {
+        position: absolute !important;
+      }
+      .txt-content {
+        position: absolute;
+        left: 50%;
+        top: 50%;
+        transform: translate(-50%);
+      }
+    }
+  }
 }
 
 .change-log-content {
