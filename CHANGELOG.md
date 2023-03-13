@@ -1,5 +1,11 @@
 # @digi-b2b/storybook
 
+## 1.3.3
+
+### Patch Changes
+
+- Fix peer deps for Standalone app
+
 ## 1.3.2
 
 ### Patch Changes
