@@ -1,5 +1,6 @@
-import { Story as SBStory, Canvas, StoryProps as SBStoryProps } from '@storybook/addon-docs'
 import { ToastContainer } from 'react-toastify'
+import { Canvas, Story as SBStory, StoryProps as SBStoryProps } from '@storybook/addon-docs'
+
 import 'react-toastify/dist/ReactToastify.css'
 
 type StoryProps = {
