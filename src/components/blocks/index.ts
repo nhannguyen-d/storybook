@@ -1,3 +1,3 @@
-export * from './StoryDoc'
-export * from './Story'
 export * from './MDXContainer'
+export * from './Story'
+export * from './StoryDoc'

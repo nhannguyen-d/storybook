@@ -1,7 +1,8 @@
-import { createGlobalStyle } from 'styled-components'
-import rgba from 'polished/lib/color/rgba'
-import lighten from 'polished/lib/color/lighten'
 import darken from 'polished/lib/color/darken'
+import lighten from 'polished/lib/color/lighten'
+import rgba from 'polished/lib/color/rgba'
+import { createGlobalStyle } from 'styled-components'
+
 import cssColor from '../variables/cssColor'
 import reboot from './_reboot'
 

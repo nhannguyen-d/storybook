@@ -1,7 +1,8 @@
-import { ThemeProvider as StyledThemeProvider } from 'styled-components'
-import { ThemeProvider, createTheme, Theme } from '@mui/material/styles'
 import { StyledEngineProvider } from '@mui/material'
 import CssBaseline from '@mui/material/CssBaseline'
+import { createTheme, Theme, ThemeProvider } from '@mui/material/styles'
+import { ThemeProvider as StyledThemeProvider } from 'styled-components'
+
 import themeOptions from '../../styles/theme'
 
 interface Props{

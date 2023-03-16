@@ -1,5 +1,5 @@
 import { Merge } from '../../utils/mixins'
-import { IBp, cssBp } from './cssBreakpoint'
+import { cssBp, IBp } from './cssBreakpoint'
 
 interface IFontSize {
   fontSize: number

@@ -1,6 +1,6 @@
-import { Source, Props } from '@storybook/addon-docs'
+import { Props, Source } from '@storybook/addon-docs'
 
-import { StoryTabs, StoryTabsProps, DocHeader, DocHeaderProps } from '@stb/components/UI'
+import { DocHeader, DocHeaderProps, StoryTabs, StoryTabsProps } from '@stb/components/UI'
 
 export type StoryDocProps = {
     component?: React.ComponentType<any>

@@ -10,4 +10,5 @@ const breakpoints: BreakpointsOptions = {
   },
 }
 
+
 export default breakpoints

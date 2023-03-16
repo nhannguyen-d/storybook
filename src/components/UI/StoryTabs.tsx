@@ -1,4 +1,4 @@
-import { ReactNode, useState, createElement, useMemo, useRef, useEffect, ReactElement } from 'react'
+import { createElement, ReactElement, ReactNode, useEffect, useMemo, useRef, useState } from 'react'
 import clsx from 'clsx'
 
 import './StoryTabs.scss'
