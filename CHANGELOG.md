@@ -1,5 +1,11 @@
 # @digi-b2b/storybook
 
+## 1.3.4
+
+### Patch Changes
+
+- Release 20230607
+
 ## 1.3.3
 
 ### Patch Changes
